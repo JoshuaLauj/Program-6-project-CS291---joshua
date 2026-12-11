@@ -1,0 +1,11 @@
+R1,H,A,B,I-70,8,70
+R2,H,B,C,I-670,5,670
+R3,L,C,F,Campus Route,4,35
+R4,H,A,D,I-635,7,635
+R5,H,D,B,Highway Connector,6,635
+R6,L,D,E,Local Connector,9,35
+R7,L,E,F,Campus Connector,10,45
+R8,L,B,E,City Connector,12,35
+R9,L,C,G,Library Connector,2,25
+R10,L,C,H,Station Connector,1,25
+R11,L,F,I,Shopping Connector,2,35
